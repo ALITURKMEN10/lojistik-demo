@@ -5,3 +5,5 @@ export ALICI_ADRES="aliturkmen4340@gmail.com"
 .venv/
 uyari_log.txt
 uyari_raporu.csv
+test.py
+.DS_Store
