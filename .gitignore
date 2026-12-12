@@ -1,0 +1,7 @@
+export GMAIL_ADRES="gennifer4340@gmail.com"
+export GMAIL_UYGULAMA_SIFRESI="qktq kxuc jmkt ikhw"
+export ALICI_ADRES="aliturkmen4340@gmail.com"
+.env
+.venv/
+uyari_log.txt
+uyari_raporu.csv
